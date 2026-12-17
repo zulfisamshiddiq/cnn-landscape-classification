@@ -1,0 +1,5 @@
+* text=auto
+*.ipynb eol=lf
+*.py eol=lf
+*.md eol=lf
+*.txt eol=lf
