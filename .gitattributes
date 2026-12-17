@@ -1,0 +1,4 @@
+* text=auto
+*.ipynb eol=lf
+*.py eol=lf
+*.sh eol=lf

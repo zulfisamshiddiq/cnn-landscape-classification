@@ -1,0 +1,43 @@
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# File copy
+template-backup.ipynb
+
+# Dataset
+dataset/
+dataset_split/
+
+# Model artifacts
+saved_model/
+tfjs_model/
+tflite/
+
+# Catatan pribadi
+personal_notes/
